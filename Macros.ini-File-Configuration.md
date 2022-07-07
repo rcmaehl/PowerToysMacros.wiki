@@ -1,3 +1,6 @@
+## Details
+Macros.ini is a file located in `%localappdata%\PowerToysMacros\` that defines Macros to be used.
+
 ## Macro Overview
 ```
 [MacroName]
