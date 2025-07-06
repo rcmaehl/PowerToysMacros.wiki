@@ -56,7 +56,7 @@ Type|Description|Added|Last Modified
 Command|Executes a Command defined in `Data`, the same as `Win+R`|0.1.0.0|0.3.0.0
 RawText|Inputs Plaintext defined in `Data`|0.2.0.0|-
 SpecialText|Inputs [Formatted Text](https://www.autoitscript.com/autoit3/docs/appendix/SendKeys.htm) defined in `Data`|0.2.0.0|-
-WaitFor|Waits for a `Process` or `Window` as selected using `Kine` field|0.4.0.0|-
+WaitFor|Waits for a `Process` or `Window` as selected using `Kind` field|0.4.0.0|-
 
 ## Verb Overview
 ### Verb is only used with the `Command` Type.
