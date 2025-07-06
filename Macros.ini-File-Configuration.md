@@ -6,11 +6,10 @@ Macros.ini is a file located in `%localappdata%\PowerToysMacros\` that defines M
 [MacroName]
 Type=
 Data=
-Kind=
-Mode=
-Verb=
 RunAfter=
 ```
+
+<!-- TODO: Convert to Field Availability Matrix, Create a Wiki Page for each Macro Type, and Add Overview information for each field as applicable for that Macro Type -->
 
 Field|Description|Added|Last Modified
 ----|----|----|-----
@@ -18,9 +17,10 @@ Field|Description|Added|Last Modified
 Type|Macro Type. See [Type Overview](https://github.com/rcmaehl/PowerToysMacros/wiki/Macros.ini-File-Configuration#type-overview)|0.1.0.0|-
 Data|Data is the Data to be Used depending on the [Macro Type](https://github.com/rcmaehl/PowerToysMacros/wiki/Macros.ini-File-Configuration#type-overview) specified|0.1.0.0|-
 |||
-Kind|Only used with `WaitFor` Macro Type|0.4.0.0|-
-Mode|Only used with `WaitFor` Macro Type|0.4.0.0|-
-Verb|Only used with `Command` Macro Type. See [Verb Overview](https://github.com/rcmaehl/PowerToysMacros/wiki/Macros.ini-File-Configuration/_edit#verb-overview)|0.3.0.0|-
+Kind|Only used with `WaitFor` Macro Type. See [Kind Overview](https://github.com/rcmaehl/PowerToysMacros/wiki/Macros.ini-File-Configuration#kind-overview)|0.4.0.0|-
+Mode|Only used with `RawText`, `SpecialText`, and `WaitFor` Macro Types. See [Mode Overview](https://github.com/rcmaehl/PowerToysMacros/wiki/Macros.ini-File-Configuration#mode-overview)|0.4.0.0|-
+Receiver|Only used with `RawText` and `SpecialText` Macro Types. See [Receiver Overview](https://github.com/rcmaehl/PowerToysMacros/wiki/Macros.ini-File-Configuration#receiver-overview)|0.4.0.0|-
+Verb|Only used with `Command` Macro Type. See [Verb Overview](https://github.com/rcmaehl/PowerToysMacros/wiki/Macros.ini-File-Configuration#verb-overview)|0.3.0.0|-
 |||
 RunAfter|`MacroName` with or without `[` and `]` to run after Completion|0.3.0.0|0.4.0.0
 
@@ -49,6 +49,31 @@ Value|Data
 
 
 #### NOTE: Setting Data to `{0}` by itself is not allowed
+
+## Kind Overview
+### Kind is used with `WaitFor` Macro Type.
+Kind|Description|Added|Last Modified
+----|----|----|----
+Process|Waits for a Process to exist as defined in `Data`|0.4.0.0|-
+Window|Waits for a Process to exist as defined in `Data`. Behavior can be adjusted using `Mode`. See [Mode Overview](https://github.com/rcmaehl/PowerToysMacros/wiki/Macros.ini-File-Configuration#mode-overview)|0.4.0.0|-
+
+## Mode Overview
+### Mode used with `RawText`, `SpecialText`, and `WaitFor` Macro Types
+Mode|Description|Added|Last Modified
+----|----|----|----
+-4|Advanced mode (Case Insensitive). See [Window Titles and Text](https://www.autoitscript.com/autoit3/docs/intro/windowsadvanced.htm)|0.4.0.0|-
+-3|Exact title match (Case Insensitive)|0.4.0.0|-
+-2|Matches any substring in the title (Case Insensitive)|0.4.0.0|-
+-1|Matches partial titles from the start (Case Insensitive)|0.4.0.0|-
+|||
+1|Matches partial titles from the start|0.4.0.0|-
+2|Matches any substring in the title|0.4.0.0|-
+3|Exact title match|0.4.0.0|-
+4|Advanced mode. See [Window Titles and Text](https://www.autoitscript.com/autoit3/docs/intro/windowsadvanced.htm)|0.4.0.0|-
+
+## Receiver Overview
+### Receiver used with `RawText` and `SpecialText` Macro Types
+Receiver can be set to activate a Window before RawText or SpecialText is sent. Behavior can be adjusted using `Mode`. See [Mode Overview](https://github.com/rcmaehl/PowerToysMacros/wiki/Macros.ini-File-Configuration#mode-overview)
 
 ## Type Overview
 Type|Description|Added|Last Modified
