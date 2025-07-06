@@ -24,7 +24,7 @@ Verb|Only used with `Command` Macro Type. See [Verb Overview](https://github.com
 |||
 RunAfter|`MacroName` with or without `[` and `]` to run after Completion|0.3.0.0|0.4.0.0
 
-#### NOTE: As of 0.4.0.0, The `MacroName` of `Settings` is reserved for internal use.
+#### NOTE: As of 0.5.0.0, The `MacroName` of `Settings` is reserved for internal use.
 
 ## Data Overview
 Data is the Data to be Used depending on the [Macro Type](https://github.com/rcmaehl/PowerToysMacros/wiki/Macros.ini-File-Configuration#type-overview) specified. Additional Data can be sent to the macro by defining it in PowerToys run.
