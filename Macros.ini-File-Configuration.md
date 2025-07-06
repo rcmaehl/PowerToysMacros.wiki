@@ -9,6 +9,7 @@ Verb=
 Data=
 RunAfter=
 ```
+#### NOTE: As of 0.4.0.0, The MacroName of "Settings" is reserved for internal use.
 
 ## Types Overview
 Type|Description|Added|Modified
@@ -51,7 +52,7 @@ Value|Data
 `{1...16777216}`|This will crash
 
 
-#### Setting Data to `{0}` by itself is not allowed
+#### NOTE: Setting Data to `{0}` by itself is not allowed
 
 ## RunAfter Overview
 RunAfter can be set to run multiple Macros in succession. The same parameters from PowerToys run will be sent to each Macro. In the Example below, `macro:SA Cat Pics` will search Google, Bing, and Yahoo for Cat Pics.
